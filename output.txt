@@ -1,0 +1,32 @@
+PS C:\Users\KONZA-VDI\Desktop\week1-market-stall-helper> dart run market_stall_helper.dart
+===== MARKET STALL CARD =====
+Owner: Ekai
+Stall: Ekai Fresh Tilapia
+Town: Kalokol
+Phone: not available
+
+===== TILAPIA PRICE LIST =====
+1 kg: KES 250
+2 kg: KES 500
+3 kg: KES 750
+4 kg: KES 1000
+5 kg: KES 1250
+6 kg: KES 1500
+7 kg: KES 1750
+8 kg: KES 2000
+9 kg: KES 2250
+10 kg: KES 2250
+11 kg: KES 2475
+12 kg: KES 2700
+
+===== TODAY'S SALES =====
+Kilograms sold: 14 kg
+Total before discount: KES 3500
+Total after discount: KES 3150
+Market advice: Great day!
+
+===== SOLAR PANEL SAVINGS =====
+Solar panel cost: KES 12000
+Weekly savings: KES 1500
+Total savings: KES 12000
+Weeks needed: 8 weeks
